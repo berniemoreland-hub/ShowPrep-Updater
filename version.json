@@ -1,8 +1,8 @@
 {
   "app": "ShowPrep",
-  "version": "3.19.0",
+  "version": null,
   "channel": "stable",
-  "status": "repository-initialized",
+  "status": "pending-validated-build",
   "package": null,
-  "notes": "No automatic update package has been published yet. Installed builds do not auto-update until an updater-enabled build is installed."
+  "notes": "No release package is published. The candidate Build 3.19 ZIP did not pass validation: its package.json reports 3.18.0 and its build notes identify older Build 3.5/3.18 content. Do not install updates from this repository until a verified, data-free package and updater-enabled build are published."
 }
