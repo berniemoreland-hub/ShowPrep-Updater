@@ -1,0 +1,8 @@
+{
+  "app": "ShowPrep",
+  "version": "3.19.0",
+  "channel": "stable",
+  "status": "repository-initialized",
+  "package": null,
+  "notes": "No automatic update package has been published yet. Installed builds do not auto-update until an updater-enabled build is installed."
+}
