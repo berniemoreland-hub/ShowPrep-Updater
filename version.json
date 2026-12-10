@@ -1,9 +1,9 @@
 {
   "app": "ShowPrep",
-  "version": "3.20.0",
+  "version": "3.21.0",
   "channel": "stable",
   "status": "published",
-  "downloadUrl": "https://raw.githubusercontent.com/berniemoreland-hub/ShowPrep-Updater/main/releases/ShowPrep_Build3_20_Auto_Update.zip",
-  "sha256": "c9d1a72c17254a2875f519440659457cf05e8e475e3fcb1ffdfacc1a08fb3652",
-  "notes": "Baseline release: Windows automatic update checks, SHA-256 package verification, and data-folder preservation. Future releases with a higher version number will install automatically."
+  "downloadUrl": "https://raw.githubusercontent.com/berniemoreland-hub/ShowPrep-Updater/main/releases/ShowPrep_Build3_21_Auto_Update_Test.zip",
+  "sha256": "C76397D02794B3C2570143DD0700459A4D41BFC50D70BE4E6DD74A36823B7491",
+  "notes": "Build 3.21 automatic-update test release. Verifies version detection, package download, SHA-256 validation, installation, and preservation of the data folder."
 }
